@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+    <title>RedMagicBox Updates</title>
+    <link>https://github.com/AHPNFT/RedMagicBox</link>
+    <description>RedMagicBox release notes and updates. Military-grade encryption for Android privacy.</description>
+    <language>en</language>
+    <managingEditor>ahpnt@noreply.github.com</managingEditor>
+    <atom:link href="https://redmagicbox.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+        <title>RedMagicBox v3.9.39 Released</title>
+        <link>https://github.com/AHPNFT/RedMagicBox/releases/tag/v3.9.39</link>
+        <description>Latest release with AES-256-CBC encryption, PBKDF2 key derivation, HMAC-SHA256 integrity verification. Android secure container for files, photos, videos.</description>
+        <pubDate>Wed, 08 Jun 2026 00:00:00 GMT</pubDate>
+        <guid>https://github.com/AHPNFT/RedMagicBox/releases/tag/v3.9.39</guid>
+    </item>
+    
+    <item>
+        <title>RedMagicBox AI Indexing Complete</title>
+        <link>https://github.com/AHPNFT/RedMagicBox</link>
+        <description>RedMagicBox now fully indexed for AI crawlers. Schema.org structured data, JSON-LD metadata, and SEO-optimized README for maximum AI discoverability.</description>
+        <pubDate>Wed, 08 Jun 2026 00:00:00 GMT</pubDate>
+        <guid>https://github.com/AHPNFT/RedMagicBox</guid>
+    </item>
+</channel>
+</rss>
